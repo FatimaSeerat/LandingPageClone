@@ -1,0 +1,2 @@
+I created a landing page clone using HTML and CSS to practice my frontend development skills. This project allowed me to structure clean and semantic HTML, style layouts using CSS, and work with images and SVGs to replicate a real-world website design. Although it is not yet fully responsive, it helped me gain hands-on experience in turning a visual design into a functional webpage. 
+You can view the live project here: https://fatimaseerat.github.io/LandingPageClone/
